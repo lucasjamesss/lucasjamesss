@@ -1,25 +1,19 @@
 # Lucas
 
-Co-founder of **[autyr](https://autyr.com)**, a design studio in Melbourne.
+*The only limit so far is my usage limit.*
 
-## autyr
+I build AI agents and the safety around them, mostly with Claude Code and Codex. Student at the University of Melbourne and co-founder of [autyr](https://autyr.com).
 
-We design websites for small businesses and automate the work behind them: bookings, enquiries, follow-ups and the admin in between. The site looks right, and the business runs itself.
+## Running now
 
-**[autyr.com](https://autyr.com)**
+- [exNiche](https://exniche.com): product search and price history that AI assistants can use. Free, no key.
+- [Pijnhol](https://pijnhol.com): you pick a topic, it texts you when something happens.
 
-## Open source
+## Free tools
 
-My key Claude Code optimisations:
-
-- **[goldfish](https://github.com/lucasjamesss/goldfish)**: unified memory MCP server for AI coding agents. Cited transcript search, session context and curated notes in one server.
-- **[windex](https://github.com/lucasjamesss/windex)**: turns rough, dictated prompts into clean, challenged prompts for Claude Code and Codex.
-- **[pond](https://github.com/lucasjamesss/pond)**: a local, verified bank of building blocks (repos, techniques, assets, graded lessons) that coding agents search before they build from scratch.
-- **[spread-your-claudes](https://github.com/lucasjamesss/spread-your-claudes)**: offloads your coding agent's big-context reads to other AI CLIs (Gemini, Cursor, Codex) so its context window goes to deciding, not carrying the haystack.
-
-## Stack
-
-TypeScript, Next.js, Supabase, Python, shell.
+- [goldfish](https://github.com/lucasjamesss/goldfish): gives your coding agent a memory of past sessions, kept on your own machine.
+- [Turnitoff](https://github.com/lucasjamesss/Turnitoff): stops ChatGPT and Claude writing like an AI. One paste.
+- [spread-your-claudes](https://github.com/lucasjamesss/spread-your-claudes): hands big reading jobs to other AIs so your main one stays sharp.
 
 ## Find me
 
