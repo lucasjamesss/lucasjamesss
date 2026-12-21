@@ -17,4 +17,4 @@ I build AI agents and the safety around them, mostly with Claude Code and Codex.
 
 ## Find me
 
-[autyr.com](https://autyr.com) · [LinkedIn](https://www.linkedin.com/in/lucas-james-0a1917383/)
+[autyr.com](https://autyr.com) · [LinkedIn](https://www.linkedin.com/in/lucasjames/)
