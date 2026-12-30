@@ -1,20 +1,5 @@
-# Lucas
+<p><a href="https://autyr.com"><img src="art/autyr.png" width="100%" align="top" alt="autyr. Automated and designed. Websites and automation for small businesses. Co-founded by Lucas James."></a><a href="https://pijnhol.com"><img src="art/pijnhol.png" width="100%" align="top" alt="Pijnhol: pick a topic, it texts you when something happens."></a><a href="https://github.com/lucasjamesss/goldfish"><img src="art/goldfish.png" width="100%" align="top" alt="goldfish: memory for coding agents, kept on your own machine."></a><a href="https://github.com/lucasjamesss/flickshot"><img src="art/flickshot.png" width="100%" align="top" alt="Flickshot: swipe an iPhone screenshot onto your Mac."></a><a href="https://github.com/lucasjamesss/pond"><img src="art/pond.png" width="100%" align="top" alt="Pond: building blocks an agent checks before it codes."></a><a href="https://github.com/lucasjamesss/Turnitoff"><img src="art/turnitoff.png" width="100%" align="top" alt="Turnitoff: stops ChatGPT and Claude writing like an AI."></a><a href="https://github.com/lucasjamesss/spread-your-claudes"><img src="art/spread-your-claudes.png" width="100%" align="top" alt="spread-your-claudes: hands big reading jobs to other AIs."></a><a href="https://github.com/lucasjamesss/windex"><img src="art/windex.png" width="100%" align="top" alt="Windex: turns a rough, dictated prompt into a clear one."></a></p>
 
-*The only limit so far is my usage limit.*
-
-I build AI agents and the safety around them, mostly with Claude Code and Codex. Student at the University of Melbourne and co-founder of [autyr](https://autyr.com).
-
-## Running now
-
-- [exNiche](https://exniche.com): product search and price history that AI assistants can use. Free, no key.
-- [Pijnhol](https://pijnhol.com): you pick a topic, it texts you when something happens.
-
-## Free tools
-
-- [goldfish](https://github.com/lucasjamesss/goldfish): gives your coding agent a memory of past sessions, kept on your own machine.
-- [Turnitoff](https://github.com/lucasjamesss/Turnitoff): stops ChatGPT and Claude writing like an AI. One paste.
-- [spread-your-claudes](https://github.com/lucasjamesss/spread-your-claudes): hands big reading jobs to other AIs so your main one stays sharp.
-
-## Find me
+I'm Lucas. I build AI agents and the safety around them, mostly with Claude Code and Codex, and study at the University of Melbourne.
 
 [autyr.com](https://autyr.com) · [LinkedIn](https://www.linkedin.com/in/lucasjames/)
